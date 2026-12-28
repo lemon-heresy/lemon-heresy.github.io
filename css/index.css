@@ -1,4 +1,4 @@
-div.title {
-    margin-left: 1em;
-    margin-right: 1em;
-}
+/* 柠檬邪教 · 全站重构（深色高级感 + 柠檬黄） */
+body{background:#0c0d08;color:#f5f2e4;font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+div.title{margin-left:1em;margin-right:1em;color:#ffd23f;font-weight:900}
+a{color:#ffd23f}

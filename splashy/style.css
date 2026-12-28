@@ -11,26 +11,26 @@
 
 /* ----------------------------- 1. 设计变量 ----------------------------- */
 :root {
-  --bg: #f4f5fb;
-  --surface: #ffffff;
-  --surface-soft: #f8f9ff;
-  --ink: #161a2e;
-  --ink-2: #454b63;
-  --muted: #8b91a8;
-  --line: #e7e9f5;
-  --line-strong: #d9dcee;
+  --bg: #0c0d08;
+  --surface: #171910;
+  --surface-soft: #1d1f14;
+  --ink: #f5f2e4;
+  --ink-2: #cfc9ae;
+  --muted: #a8a48f;
+  --line: rgba(255,210,63,.16);
+  --line-strong: rgba(255,255,255,.14);
 
-  --brand: #4f46e5;
-  --brand-2: #7c3aed;
-  --brand-soft: #eef0ff;
-  --brand-ink: #3730a3;
+  --brand: #ffd23f;
+  --brand-2: #e8a90c;
+  --brand-soft: rgba(255,210,63,.12);
+  --brand-ink: #191a08;
 
-  --ok: #128a4b;
-  --ok-soft: #e8f8ee;
-  --bad: #d81b46;
-  --bad-soft: #fff0f3;
-  --warn: #b45309;
-  --warn-soft: #fff7e6;
+  --ok: #7ee787;
+  --ok-soft: rgba(126,231,135,.12);
+  --bad: #ff4b3e;
+  --bad-soft: rgba(255,75,62,.12);
+  --warn: #ffb03a;
+  --warn-soft: rgba(255,176,58,.12);
 
   --radius-xl: 26px;
   --radius-lg: 20px;
@@ -39,7 +39,7 @@
 
   --shadow-card: 0 24px 60px -20px rgba(28, 35, 80, 0.22), 0 2px 6px rgba(28, 35, 80, 0.04);
   --shadow-soft: 0 10px 30px -12px rgba(28, 35, 80, 0.18);
-  --shadow-btn: 0 12px 24px -10px rgba(79, 70, 229, 0.55);
+  --shadow-btn: 0 12px 24px -10px rgba(255, 210, 63, 0.55);
 
   --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
@@ -95,12 +95,12 @@ input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 .card:focus-visible {
-  outline: 3px solid rgba(79, 70, 229, 0.35);
+  outline: 3px solid rgba(255, 210, 63, 0.35);
   outline-offset: 2px;
 }
 
 ::selection {
-  background: rgba(79, 70, 229, 0.18);
+  background: rgba(255, 210, 63, 0.18);
 }
 
 /* ----------------------------- 3. 背景装饰 ----------------------------- */
@@ -125,7 +125,7 @@ textarea:focus-visible,
   height: 460px;
   top: -180px;
   left: -120px;
-  background: radial-gradient(circle at 30% 30%, #c7d2fe, #a5b4fc 45%, transparent 70%);
+  background: radial-gradient(circle at 30% 30%, #ffe873, #ffd23f 45%, transparent 70%);
 }
 
 .orb-2 {
@@ -133,7 +133,7 @@ textarea:focus-visible,
   height: 520px;
   top: 10%;
   right: -220px;
-  background: radial-gradient(circle at 50% 50%, #e9d5ff, #c4b5fd 45%, transparent 72%);
+  background: radial-gradient(circle at 50% 50%, #ffe873, #e8a90c 45%, transparent 72%);
   opacity: 0.42;
 }
 
@@ -142,7 +142,7 @@ textarea:focus-visible,
   height: 420px;
   bottom: -220px;
   left: 30%;
-  background: radial-gradient(circle at 50% 50%, #bae6fd, #93c5fd 45%, transparent 72%);
+  background: radial-gradient(circle at 50% 50%, #b7f0bd, #7ee787 45%, transparent 72%);
   opacity: 0.35;
 }
 
@@ -150,8 +150,8 @@ textarea:focus-visible,
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(79, 70, 229, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(79, 70, 229, 0.045) 1px, transparent 1px);
+    linear-gradient(rgba(255, 210, 63, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 210, 63, 0.045) 1px, transparent 1px);
   background-size: 44px 44px;
   -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 75%);
   mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 75%);
@@ -189,7 +189,7 @@ textarea:focus-visible,
   height: 52px;
   flex: 0 0 auto;
   border-radius: 16px;
-  background: linear-gradient(135deg, #6366f1, #7c3aed 60%, #a855f7);
+  background: linear-gradient(135deg, #ffd23f, #e8a90c 60%, #ffb03a);
   color: #fff;
   font-family: var(--font-word);
   font-size: 21px;
@@ -226,7 +226,7 @@ textarea:focus-visible,
   gap: 8px;
   height: 44px;
   padding: 0 34px 0 14px;
-  background: rgba(255, 255, 255, 0.82);
+  background: rgba(23, 25, 16, 0.82);
   border: 1px solid var(--line);
   border-radius: 999px;
   box-shadow: 0 4px 14px -8px rgba(28, 35, 80, 0.25);
@@ -271,7 +271,7 @@ textarea:focus-visible,
   align-items: center;
   gap: 4px;
   padding: 4px;
-  background: rgba(255, 255, 255, 0.75);
+  background: rgba(23, 25, 16, 0.82);
   border: 1px solid var(--line);
   border-radius: 999px;
   box-shadow: 0 4px 14px -8px rgba(28, 35, 80, 0.25);
@@ -309,7 +309,7 @@ textarea:focus-visible,
   padding: 0 16px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.82);
+  background: rgba(23, 25, 16, 0.82);
   color: var(--ink);
   font-size: 13.5px;
   font-weight: 700;
@@ -328,7 +328,7 @@ textarea:focus-visible,
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #6366f1, #a855f7);
+  background: linear-gradient(135deg, #ffd23f, #ffb03a);
   box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.16);
 }
 
@@ -343,7 +343,7 @@ textarea:focus-visible,
 .stat {
   position: relative;
   padding: 13px 15px 12px;
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(23, 25, 16, 0.82);
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   box-shadow: 0 6px 20px -14px rgba(28, 35, 80, 0.3);
@@ -357,7 +357,7 @@ textarea:focus-visible,
   position: absolute;
   inset: 0 0 auto 0;
   height: 3px;
-  background: linear-gradient(90deg, #6366f1, #a855f7, #38bdf8);
+  background: linear-gradient(90deg, #ffd23f, #ffb03a, #7ee787);
   opacity: 0.5;
 }
 
@@ -384,7 +384,7 @@ textarea:focus-visible,
   height: 3px;
   margin-top: 6px;
   border-radius: 99px;
-  background: #eceef8;
+  background: #26281a;
   overflow: hidden;
 }
 
@@ -393,7 +393,7 @@ textarea:focus-visible,
   width: 0;
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, #6366f1, #a855f7);
+  background: linear-gradient(90deg, #ffd23f, #ffb03a);
   transition: width 0.35s ease;
 }
 
@@ -402,7 +402,7 @@ textarea:focus-visible,
   height: 7px;
   margin-bottom: 18px;
   border-radius: 99px;
-  background: rgba(79, 70, 229, 0.1);
+  background: rgba(255, 210, 63, 0.1);
   overflow: hidden;
 }
 
@@ -411,7 +411,7 @@ textarea:focus-visible,
   width: 0;
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, #4f46e5, #7c3aed 55%, #d946ef);
+  background: linear-gradient(90deg, #ffd23f, #e8a90c 55%, #ff4b3e);
   box-shadow: 0 0 12px rgba(124, 58, 237, 0.55);
   transition: width 0.35s ease;
 }
@@ -429,7 +429,7 @@ textarea:focus-visible,
   padding: 26px 30px 24px;
   background:
     radial-gradient(circle at 100% 0%, rgba(238, 240, 255, 0.9), transparent 45%),
-    linear-gradient(180deg, #ffffff, #fcfcff);
+    linear-gradient(180deg, #ffffff, #1d1f14);
   border: 1px solid rgba(226, 228, 245, 0.9);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-card);
@@ -444,7 +444,7 @@ textarea:focus-visible,
   position: absolute;
   inset: 0 0 auto 0;
   height: 3px;
-  background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899, #38bdf8);
+  background: linear-gradient(90deg, #ffd23f, #ffb03a, #ff4b3e, #7ee787);
   opacity: 0.75;
 }
 
@@ -481,7 +481,7 @@ textarea:focus-visible,
   height: 26px;
   padding: 0 10px;
   border-radius: 999px;
-  background: #f1f2fb;
+  background: #26281a;
   color: #5b607a;
   font-size: 11.5px;
   font-weight: 600;
@@ -621,7 +621,7 @@ textarea:focus-visible,
 .example {
   margin-top: 16px;
   padding: 14px 16px;
-  border-left: 3px solid #c7d2fe;
+  border-left: 3px solid #ffe873;
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   background: rgba(238, 240, 255, 0.55);
 }
@@ -708,7 +708,7 @@ textarea:focus-visible,
 
 .option:hover:not(:disabled) {
   border-color: #b9bdf3;
-  background: #fbfbff;
+  background: #1d1f14;
   transform: translateY(-1px);
 }
 
@@ -723,7 +723,7 @@ textarea:focus-visible,
   height: 26px;
   flex: 0 0 auto;
   border-radius: 8px;
-  background: #f1f2fb;
+  background: #26281a;
   color: #6b7089;
   font-size: 12px;
   font-weight: 800;
@@ -832,7 +832,7 @@ textarea:focus-visible,
 }
 
 .spell-input:focus {
-  border-color: #a5b4fc;
+  border-color: #ffd23f;
   box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.13);
   outline: none;
 }
@@ -904,14 +904,14 @@ textarea:focus-visible,
 }
 
 .btn.primary {
-  background: linear-gradient(135deg, #5b5bf6, #7c3aed 55%, #8b5cf6);
+  background: linear-gradient(135deg, #5b5bf6, #e8a90c 55%, #8b5cf6);
   color: #fff;
   box-shadow: var(--shadow-btn);
 }
 
 .btn.primary:hover {
   transform: translateY(-1px);
-  box-shadow: 0 16px 30px -12px rgba(79, 70, 229, 0.65);
+  box-shadow: 0 16px 30px -12px rgba(255, 210, 63, 0.65);
 }
 
 .btn.danger {
@@ -985,7 +985,7 @@ textarea:focus-visible,
   padding: 0 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(23, 25, 16, 0.82);
   color: var(--ink-2);
   font-size: 12.5px;
   font-weight: 600;
@@ -1004,7 +1004,7 @@ textarea:focus-visible,
   height: 19px;
   padding: 0 5px;
   border-radius: 999px;
-  background: #f1f2fb;
+  background: #26281a;
   color: #5b607a;
   font-size: 10.5px;
   font-weight: 800;
@@ -1138,7 +1138,7 @@ textarea:focus-visible,
   padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  background: #fcfcff;
+  background: #1d1f14;
   transition: border-color 0.16s ease, background 0.16s ease;
 }
 
@@ -1213,7 +1213,7 @@ textarea:focus-visible,
 .mini-btn:hover {
   border-color: #c7cbf0;
   color: var(--brand-ink);
-  background: #fbfbff;
+  background: #1d1f14;
 }
 
 .mini-btn.danger:hover {
@@ -1232,7 +1232,7 @@ textarea:focus-visible,
   padding: 42px 16px;
   border: 1.5px dashed var(--line-strong);
   border-radius: var(--radius-lg);
-  background: #fcfcff;
+  background: #1d1f14;
   text-align: center;
 }
 
@@ -1316,7 +1316,7 @@ textarea:focus-visible,
 
 .field input:focus,
 .field textarea:focus {
-  border-color: #a5b4fc;
+  border-color: #ffd23f;
   box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
   outline: none;
 }
@@ -1691,3 +1691,15 @@ textarea:focus-visible,
     transition-duration: 0.001ms !important;
   }
 }
+
+/* ===== 柠檬邪教全站重构主题覆盖：深色高级感 + 柠檬黄 ===== */
+body{background:radial-gradient(900px 500px at 85% -10%,rgba(255,210,63,.14),transparent 60%),var(--bg)}
+.logo{background:linear-gradient(140deg,#ffd23f,#e8a90c);color:#191a08}
+select,input[type=text],textarea{background:#0e0f09;color:var(--ink)}
+
+/* 深色主题收尾覆盖 */
+.btn.primary{color:#191a08}
+.seg-btn.is-active{background:#ffd23f;color:#191a08}
+.card{background:linear-gradient(160deg,#1d1f14,#171910)}
+.btn.primary{background:linear-gradient(135deg,#ffd23f,#e8a90c)}
+.btn.ghost{background:rgba(23,25,16,.82);color:var(--ink)}
