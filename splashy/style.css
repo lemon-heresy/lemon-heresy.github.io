@@ -11,26 +11,26 @@
 
 /* ----------------------------- 1. 设计变量 ----------------------------- */
 :root {
-  --bg: #0c0d08;
-  --surface: #171910;
-  --surface-soft: #1d1f14;
-  --ink: #f5f2e4;
-  --ink-2: #cfc9ae;
-  --muted: #a8a48f;
-  --line: rgba(255,210,63,.16);
-  --line-strong: rgba(255,255,255,.14);
+  --bg: #fefaeB;
+  --surface: #fffdf6;
+  --surface-soft: #fff8e2;
+  --ink: #332a0f;
+  --ink-2: #55482a;
+  --muted: #6f6248;
+  --line: rgba(160,124,13,.28);
+  --line-strong: rgba(51,42,15,.18);
 
-  --brand: #ffd23f;
-  --brand-2: #e8a90c;
-  --brand-soft: rgba(255,210,63,.12);
-  --brand-ink: #191a08;
+  --brand: #f9bf10;
+  --brand-2: #d99a06;
+  --brand-soft: rgba(253,218,114,.45);
+  --brand-ink: #332a0f;
 
-  --ok: #7ee787;
-  --ok-soft: rgba(126,231,135,.12);
-  --bad: #ff4b3e;
-  --bad-soft: rgba(255,75,62,.12);
-  --warn: #ffb03a;
-  --warn-soft: rgba(255,176,58,.12);
+  --ok: #2e7d32;
+  --ok-soft: rgba(46,125,50,.12);
+  --bad: #d93a2b;
+  --bad-soft: rgba(217,58,43,.1);
+  --warn: #b45309;
+  --warn-soft: rgba(180,83,9,.12);
 
   --radius-xl: 26px;
   --radius-lg: 20px;
@@ -226,7 +226,7 @@ textarea:focus-visible,
   gap: 8px;
   height: 44px;
   padding: 0 34px 0 14px;
-  background: rgba(23, 25, 16, 0.82);
+  background: rgba(255,253,246,.9);
   border: 1px solid var(--line);
   border-radius: 999px;
   box-shadow: 0 4px 14px -8px rgba(28, 35, 80, 0.25);
@@ -271,7 +271,7 @@ textarea:focus-visible,
   align-items: center;
   gap: 4px;
   padding: 4px;
-  background: rgba(23, 25, 16, 0.82);
+  background: rgba(255,253,246,.9);
   border: 1px solid var(--line);
   border-radius: 999px;
   box-shadow: 0 4px 14px -8px rgba(28, 35, 80, 0.25);
@@ -309,7 +309,7 @@ textarea:focus-visible,
   padding: 0 16px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(23, 25, 16, 0.82);
+  background: rgba(255,253,246,.9);
   color: var(--ink);
   font-size: 13.5px;
   font-weight: 700;
@@ -343,7 +343,7 @@ textarea:focus-visible,
 .stat {
   position: relative;
   padding: 13px 15px 12px;
-  background: rgba(23, 25, 16, 0.82);
+  background: rgba(255,253,246,.9);
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   box-shadow: 0 6px 20px -14px rgba(28, 35, 80, 0.3);
@@ -384,7 +384,7 @@ textarea:focus-visible,
   height: 3px;
   margin-top: 6px;
   border-radius: 99px;
-  background: #26281a;
+  background: #f3e5bb;
   overflow: hidden;
 }
 
@@ -429,7 +429,7 @@ textarea:focus-visible,
   padding: 26px 30px 24px;
   background:
     radial-gradient(circle at 100% 0%, rgba(238, 240, 255, 0.9), transparent 45%),
-    linear-gradient(180deg, #ffffff, #1d1f14);
+    linear-gradient(180deg, #ffffff, #fff8e2);
   border: 1px solid rgba(226, 228, 245, 0.9);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-card);
@@ -481,7 +481,7 @@ textarea:focus-visible,
   height: 26px;
   padding: 0 10px;
   border-radius: 999px;
-  background: #26281a;
+  background: #f3e5bb;
   color: #5b607a;
   font-size: 11.5px;
   font-weight: 600;
@@ -708,7 +708,7 @@ textarea:focus-visible,
 
 .option:hover:not(:disabled) {
   border-color: #b9bdf3;
-  background: #1d1f14;
+  background: #fff8e2;
   transform: translateY(-1px);
 }
 
@@ -723,7 +723,7 @@ textarea:focus-visible,
   height: 26px;
   flex: 0 0 auto;
   border-radius: 8px;
-  background: #26281a;
+  background: #f3e5bb;
   color: #6b7089;
   font-size: 12px;
   font-weight: 800;
@@ -985,7 +985,7 @@ textarea:focus-visible,
   padding: 0 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(23, 25, 16, 0.82);
+  background: rgba(255,253,246,.9);
   color: var(--ink-2);
   font-size: 12.5px;
   font-weight: 600;
@@ -1004,7 +1004,7 @@ textarea:focus-visible,
   height: 19px;
   padding: 0 5px;
   border-radius: 999px;
-  background: #26281a;
+  background: #f3e5bb;
   color: #5b607a;
   font-size: 10.5px;
   font-weight: 800;
@@ -1138,7 +1138,7 @@ textarea:focus-visible,
   padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  background: #1d1f14;
+  background: #fff8e2;
   transition: border-color 0.16s ease, background 0.16s ease;
 }
 
@@ -1213,7 +1213,7 @@ textarea:focus-visible,
 .mini-btn:hover {
   border-color: #c7cbf0;
   color: var(--brand-ink);
-  background: #1d1f14;
+  background: #fff8e2;
 }
 
 .mini-btn.danger:hover {
@@ -1232,7 +1232,7 @@ textarea:focus-visible,
   padding: 42px 16px;
   border: 1.5px dashed var(--line-strong);
   border-radius: var(--radius-lg);
-  background: #1d1f14;
+  background: #fff8e2;
   text-align: center;
 }
 
@@ -1692,14 +1692,18 @@ textarea:focus-visible,
   }
 }
 
-/* ===== 柠檬邪教全站重构主题覆盖：深色高级感 + 柠檬黄 ===== */
-body{background:radial-gradient(900px 500px at 85% -10%,rgba(255,210,63,.14),transparent 60%),var(--bg)}
-.logo{background:linear-gradient(140deg,#ffd23f,#e8a90c);color:#191a08}
-select,input[type=text],textarea{background:#0e0f09;color:var(--ink)}
+/* ===== 柠檬邪教全站重构主题覆盖：浅色系改版预览：奶油底 + 深棕墨 + 柠檬黄 ===== */
+body{background:radial-gradient(900px 500px at 85% -10%,rgba(255,207,61,.34),transparent 60%),var(--bg)}
+.logo{background:linear-gradient(140deg,#ffd23f,#e8a90c);color:#332a0f}
+select,input[type=text],textarea{background:#fffdf6;color:var(--ink)}
 
-/* 深色主题收尾覆盖 */
-.btn.primary{color:#191a08}
-.seg-btn.is-active{background:#ffd23f;color:#191a08}
-.card{background:linear-gradient(160deg,#1d1f14,#171910)}
+/* 浅色主题收尾覆盖 */
+.btn.primary{color:#332a0f}
+.seg-btn.is-active{background:#ffd23f;color:#332a0f}
+.card{background:linear-gradient(160deg,#fff8e2,#fffdf6)}
 .btn.primary{background:linear-gradient(135deg,#ffd23f,#e8a90c)}
-.btn.ghost{background:rgba(23,25,16,.82);color:var(--ink)}
+.btn.ghost{background:rgba(255,253,246,.88);color:var(--ink)}
+
+/* 浅色微交互：Emil 式按压回弹 */
+button{transition:transform .4s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,background .2s}
+button:active{transform:scale(.96)}
